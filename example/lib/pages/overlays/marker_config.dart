@@ -7,7 +7,7 @@ import 'package:amap_flutter_map_example/const_config.dart';
 import 'package:amap_flutter_map_example/widgets/amap_switch_button.dart';
 import 'package:flutter/material.dart';
 
-import 'package:amap_flutter_map_plus/amap_flutter_map_plus.dart';
+import 'package:amap_flutter_map_plus_x/amap_flutter_map.dart';
 import 'package:amap_flutter_base_plus/amap_flutter_base_plus.dart';
 import 'dart:math';
 

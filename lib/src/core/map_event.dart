@@ -1,5 +1,5 @@
 import 'package:amap_flutter_base_plus/amap_flutter_base_plus.dart';
-import 'package:amap_flutter_map_plus/amap_flutter_map_plus.dart';
+import 'package:amap_flutter_map_plus_x/amap_flutter_map.dart';
 
 ///地图事件处理
 class MapEvent<T> {

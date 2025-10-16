@@ -1,4 +1,4 @@
-import 'package:amap_flutter_map_plus/src/core/method_channel_amap_flutter_map.dart';
+import 'package:amap_flutter_map_plus_x/src/core/method_channel_amap_flutter_map.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';

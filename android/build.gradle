@@ -1,39 +1,28 @@
-group 'com.amap.flutter.amap_flutter_map'
-version '1.0'
-
-buildscript {
-    repositories {
-        google()
-        jcenter()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:3.5.0'
-    }
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
 }
-
-rootProject.allprojects {
-    repositories {
-        google()
-        jcenter()
-    }
-}
-
-apply plugin: 'com.android.library'
 
 android {
-    namespace 'com.amap.flutter.dmap'  // 添加 namespace
-    compileSdkVersion 31
+    namespace 'com.amap.flutter.amap_flutter_map'
+    compileSdk 34
 
     defaultConfig {
-        minSdkVersion 16
+        minSdk 23
+        targetSdk 34
     }
-    lintOptions {
-        disable 'InvalidPackage'
+    buildFeatures {
+        buildConfig true
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
     }
 }
 
 dependencies {
     compileOnly 'com.amap.api:3dmap:8.1.0'
 }
-

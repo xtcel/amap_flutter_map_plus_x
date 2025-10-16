@@ -1,5 +1,5 @@
 import 'package:amap_flutter_base_plus/amap_flutter_base_plus.dart';
-import 'package:amap_flutter_map_plus/amap_flutter_map_plus.dart';
+import 'package:amap_flutter_map_plus_x/amap_flutter_map.dart';
 import 'package:amap_flutter_map_example/base_page.dart';
 import 'package:amap_flutter_map_example/const_config.dart';
 import 'package:flutter/material.dart';
@@ -42,15 +42,15 @@ class _BodyState extends State<_Body> {
     return TextButton(
       onPressed: onPressed,
       style: ButtonStyle(
-        shape: WidgetStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(10))),
+        shape: MaterialStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(10))),
         //文字颜色
-        foregroundColor: WidgetStateProperty.all(Colors.white),
+        foregroundColor: MaterialStateProperty.all(Colors.white),
         //水波纹颜色
-        overlayColor: WidgetStateProperty.all(Colors.blueAccent),
+        overlayColor: MaterialStateProperty.all(Colors.blueAccent),
         //背景颜色
-        backgroundColor: WidgetStateProperty.resolveWith((states) {
+        backgroundColor: MaterialStateProperty.resolveWith((states) {
           //设置按下时的背景颜色
-          if (states.contains(WidgetState.pressed)) {
+          if (states.contains(MaterialState.pressed)) {
             return Colors.blueAccent;
           }
           //默认背景颜色

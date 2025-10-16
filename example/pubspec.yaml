@@ -15,7 +15,7 @@ dependencies:
   permission_handler: ^6.1.3
   flutter_plugin_android_lifecycle: ^2.0.0
 
-  amap_flutter_map_plus:
+  amap_flutter_map_plus_x:
     # When depending on this package from a real application you should use:
     #   amap_flutter_map: ^x.y.z
     # See https://dart.dev/tools/pub/dependencies#version-constraints

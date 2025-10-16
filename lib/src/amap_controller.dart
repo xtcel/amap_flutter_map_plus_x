@@ -1,4 +1,4 @@
-part of amap_flutter_map_plus;
+part of amap_flutter_map_plus_x;
 
 final MethodChannelAMapFlutterMap _methodChannel = AMapFlutterPlatform.instance as MethodChannelAMapFlutterMap;
 

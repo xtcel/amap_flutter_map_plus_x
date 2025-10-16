@@ -2,7 +2,7 @@ import 'package:amap_flutter_map_example/base_page.dart';
 import 'package:amap_flutter_map_example/const_config.dart';
 import 'package:flutter/material.dart';
 
-import 'package:amap_flutter_map_plus/amap_flutter_map_plus.dart';
+import 'package:amap_flutter_map_plus_x/amap_flutter_map.dart';
 
 class ShowMapPage extends BasePage {
   ShowMapPage(String title, String subTitle) : super(title, subTitle);

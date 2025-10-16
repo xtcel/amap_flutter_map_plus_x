@@ -15,6 +15,7 @@ import com.amap.api.maps.model.BitmapDescriptor;
 import com.amap.api.maps.model.BitmapDescriptorFactory;
 import com.amap.api.maps.model.CameraPosition;
 import com.amap.api.maps.model.CustomMapStyleOptions;
+import com.amap.api.maps.model.Gradient;
 import com.amap.api.maps.model.LatLng;
 import com.amap.api.maps.model.LatLngBounds;
 import com.amap.api.maps.model.MyLocationStyle;
@@ -30,7 +31,8 @@ import java.util.Map;
 
 import androidx.annotation.NonNull;
 
-import io.flutter.view.FlutterMain;
+import io.flutter.embedding.engine.loader.FlutterLoader;
+import io.flutter.FlutterInjector;
 
 /**
  * @author whm
@@ -307,7 +309,7 @@ public class ConvertUtil {
             myLocationStyle.showMyLocation(toBoolean(enableData));
         }
         //两端差异比较大，Android端设置成跟随但是不移动到中心点模式，与iOS端兼容
-        myLocationStyle.myLocationType(MyLocationStyle.LOCATION_TYPE_FOLLOW_NO_CENTER);
+        myLocationStyle.myLocationType(MyLocationStyle.LOCATION_TYPE_LOCATION_ROTATE_NO_CENTER);
 //        final Object trackingMode = map.get("trackingMode");
 //        if (null != trackingMode) {
 //            int trackingModeIndex = toInt(trackingMode);
@@ -372,16 +374,25 @@ public class ConvertUtil {
                 }
             case "fromAsset":
                 if (data.size() == 2) {
-                    return BitmapDescriptorFactory.fromAsset(
-                            FlutterMain.getLookupKeyForAsset(toString(data.get(1))));
+                    {
+                        final FlutterLoader loader = FlutterInjector.instance().flutterLoader();
+                        return BitmapDescriptorFactory.fromAsset(
+                                loader.getLookupKeyForAsset(toString(data.get(1))));
+                    }
                 } else {
-                    return BitmapDescriptorFactory.fromAsset(
-                            FlutterMain.getLookupKeyForAsset(toString(data.get(1)), toString(data.get(2))));
+                    {
+                        final FlutterLoader loader = FlutterInjector.instance().flutterLoader();
+                        return BitmapDescriptorFactory.fromAsset(
+                                loader.getLookupKeyForAsset(toString(data.get(1)), toString(data.get(2))));
+                    }
                 }
             case "fromAssetImage":
                 if (data.size() == 3) {
-                    return BitmapDescriptorFactory.fromAsset(
-                            FlutterMain.getLookupKeyForAsset(toString(data.get(1))));
+                    {
+                        final FlutterLoader loader = FlutterInjector.instance().flutterLoader();
+                        return BitmapDescriptorFactory.fromAsset(
+                                loader.getLookupKeyForAsset(toString(data.get(1))));
+                    }
                 } else {
                     throw new IllegalArgumentException(
                             "'fromAssetImage' Expected exactly 3 arguments, got: " + data.size());
@@ -517,5 +528,22 @@ public class ConvertUtil {
         return null;
     }
 
+    public static Gradient toGradient(Object o) {
+        final Map<?, ?> data = (Map<?, ?>) o;
+        final List<?> colors = toList(data.get("colors"));
+        // 转为 int[]类型
+        int[] colorInts = new int[colors.size()];
+        for (int i = 0; i < colors.size(); i++) {
+            colorInts[i] = toInt(colors.get(i));
+        }
 
+        final List<?> startPoints = toList(data.get("startPoints")) ;
+        // 转化为 float[] 类型
+        float[] startPointsFloats = new float[startPoints.size()];
+        for (int i = 0; i < startPoints.size(); i++) {
+            startPointsFloats[i] = toFloat(startPoints.get(i));
+        }
+
+        return new Gradient(colorInts, startPointsFloats);
+    }
 }

@@ -5,7 +5,7 @@ import 'package:amap_flutter_map_example/widgets/amap_switch_button.dart';
 import 'package:flutter/material.dart';
 
 import 'package:flutter/services.dart';
-import 'package:amap_flutter_map_plus/amap_flutter_map_plus.dart';
+import 'package:amap_flutter_map_plus_x/amap_flutter_map.dart';
 
 class AllMapConfigDemoPage extends BasePage {
   AllMapConfigDemoPage(String title, String subTitle) : super(title, subTitle);

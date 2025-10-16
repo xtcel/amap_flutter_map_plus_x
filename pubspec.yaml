@@ -1,6 +1,6 @@
-name: amap_flutter_map_plus
+name: amap_flutter_map_plus_x
 description: 高德地图SDK Flutter插件
-version: 3.1.1
+version: 3.1.2
 homepage: https://lbs.amap.com/
 
 environment:

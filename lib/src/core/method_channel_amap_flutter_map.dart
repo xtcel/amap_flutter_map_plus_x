@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:amap_flutter_base_plus/amap_flutter_base_plus.dart';
-import 'package:amap_flutter_map_plus/src/core/amap_flutter_platform.dart';
-import 'package:amap_flutter_map_plus/src/types/types.dart';
+import 'package:amap_flutter_map_plus_x/src/core/amap_flutter_platform.dart';
+import 'package:amap_flutter_map_plus_x/src/types/types.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
