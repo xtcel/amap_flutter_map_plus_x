@@ -1,3 +1,8 @@
+## 【3.1.2】 - 2025-10-06.
+* 修复问题：android 构建异常，过期接口 io.flutter.view.FlutterMain 替换
+* 修复问题：android 构建异常，过期接口 PluginRegistry.Registrar 替换
+* 升级 Android 项目配置解决 flutter 3.x 编译问题
+
 ## 【3.1.1】 - 2025-02-18.
 * 升级Flutter 3.0.0以上版本，解决hashValues报错
 * 解决 AAPT: error: resource android:attr/lStar not found报错

@@ -1,7 +1,10 @@
 name: amap_flutter_map_plus_x
-description: 高德地图SDK Flutter插件
+description: 高德地图SDK Flutter3.x插件，提供地图显示、定位、标记、路径规划等功能的Flutter插件
 version: 3.1.2
-homepage: https://lbs.amap.com/
+homepage: https://github.com/xtcel/amap_flutter_map_plus_x
+repository:  https://github.com/xtcel/amap_flutter_map_plus_x
+issue_tracker:  https://github.com/xtcel/amap_flutter_map_plus_x/issues
+documentation: https://lbs.amap.com/
 
 environment:
   sdk: ">=2.14.0 <4.0.0"

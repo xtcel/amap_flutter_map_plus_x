@@ -123,13 +123,13 @@
     },
     {
       "name": "flutter",
-      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.0/packages/flutter",
+      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.5/packages/flutter",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
     {
       "name": "flutter_driver",
-      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.0/packages/flutter_driver",
+      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.5/packages/flutter_driver",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -141,7 +141,7 @@
     },
     {
       "name": "flutter_test",
-      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.0/packages/flutter_test",
+      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.5/packages/flutter_test",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -153,7 +153,7 @@
     },
     {
       "name": "fuchsia_remote_debug_protocol",
-      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.0/packages/fuchsia_remote_debug_protocol",
+      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.5/packages/fuchsia_remote_debug_protocol",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -321,7 +321,7 @@
     },
     {
       "name": "sky_engine",
-      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.0/bin/cache/pkg/sky_engine",
+      "rootUri": "file:///Users/xtcel/fvm/versions/3.19.5/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -464,7 +464,7 @@
       "languageVersion": "2.14"
     }
   ],
-  "generated": "2025-10-16T03:57:11.122066Z",
+  "generated": "2025-10-16T05:26:31.629868Z",
   "generator": "pub",
-  "generatorVersion": "3.3.0"
+  "generatorVersion": "3.3.3"
 }
